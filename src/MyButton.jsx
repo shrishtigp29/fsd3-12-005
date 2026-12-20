@@ -1,14 +1,23 @@
-import React from 'react'
+import { useState } from "react";
 
-const mybutton = () => {
-    let click = 0;
-    function handleclick() {
-        // alert ("button clicked")
-    }
+const MyButton = () => {
+  const [count, setCount] = useState(0);
+
+  function Add1Click() {
+    setCount(count + 1);
+    console.log("Button clicked:", count);
+  }
+  function Sub1Click() {
+    setCount(count - 1);
+  }
+
   return (
-    <div>mybutton</div>
-    <p>Click on the button</p>
-     <button on Click={handleClick}>Click Me</button>)
-}
-
-export default mybutton
+    <div>
+      <p>Click on the button</p>
+      <h2>Button Clicked :{count}</h2>
+      <button onClick={Add1Click}>Add 1</button>
+      <button onClick={Sub1Click}>Sub 1</button>
+    </div>
+  );
+};
+export default MyButton;

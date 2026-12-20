@@ -1,15 +1,12 @@
-import React from 'react'
-//import Login19 from './components/Login19';
-//import ProductList19 from './components/ProductList19';
-//import Product from './components/Product';
-//import Login from './components/Login';
-import Registration from './components/Registration';
+// import Login from "./components/Login";
+import Login19 from "./components/Login19";
+import Registration from "./components/Registration";
+// import ProductList from "./components/ProductList";
+// import LoadProductList from "./components/ProductList19";
+// import ProductList19 from "./components/ProductList19";
+
 function App() {
-  return (
-    <>
-      <Registration />
-    </>
-  )
+  return <Registration />;
 }
 
-export default App
+export default App;
